@@ -1,0 +1,10 @@
+{
+  "name": "sitrepgo-lrb-mdmc-pekalongan",
+  "version": "1.0.0",
+  "description": "Aplikasi Android sitrepGO! - LRB-MDMC Kota Pekalongan",
+  "private": true,
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  }
+}

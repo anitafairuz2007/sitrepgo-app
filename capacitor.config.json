@@ -1,0 +1,12 @@
+{
+  "appId": "id.mdmc.pekalongan.sitrepgo",
+  "appName": "sitrepGO!",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0B192C"
+  }
+}
